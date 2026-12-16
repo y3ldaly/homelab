@@ -11,6 +11,8 @@
 Pi-hole dashboard
 Over the 24 hours shown: 37,829 DNS queries from 25 active clients, with 32.7% blocked.
 
+<img width="1456" height="815" alt="image" src="https://github.com/user-attachments/assets/8a1bc137-a244-4ce3-9121-67899a6dff3d" />
+
 ## Why Pi-hole handles DHCP
 
 I had Pi-hole handle DHCP so every device is automatically told to use it for DNS. That lets me filter domains centrally and see which device is looking up what. It sees DNS lookups only, not all network traffic.
