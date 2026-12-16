@@ -12,8 +12,15 @@ I set up WireGuard for two reasons:
 
 1. **To get past carrier DNS on Android**, so my phone's lookups go through Pi-hole.
 2. **To reach my server from anywhere**, so I can block ads wherever I am.
+3. **For security.** Traffic in the tunnel is encrypted between my device and home, even on public Wi-Fi, and the Pi-hole dashboard does not have to be exposed to the internet.
 
 It also means the Pi-hole dashboard does not have to be exposed to the internet.
+
+## On my Android
+
+Two apps for Android Auto are excluded from the tunnel. This lets me keep the VPN on while using Android Auto, instead of turning it off, forgetting about it and browsing without it. The excluded apps do not go through the VPN.
+
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/8645cd33-bb64-4f13-8b84-622bb1a554c2" />
 
 ## Setup
 
