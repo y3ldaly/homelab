@@ -7,6 +7,10 @@
 - **DNS filtering:** devices ask Pi-hole to look up domain names. It blocks domains on its blocklists and forwards the rest.
 - **DHCP:** Pi-hole gives devices their IP addresses and tells them which DNS server to use.
 
+## Dashboard
+Pi-hole dashboard
+Over the 24 hours shown: 37,829 DNS queries from 25 active clients, with 32.7% blocked.
+
 ## Why Pi-hole handles DHCP
 
 I had Pi-hole handle DHCP so every device is automatically told to use it for DNS. That lets me filter domains centrally and see which device is looking up what. It sees DNS lookups only, not all network traffic.
